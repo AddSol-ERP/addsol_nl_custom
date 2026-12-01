@@ -1,350 +1,1739 @@
 [
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2026-10-14 16:02:26.152170",
-  "name": "MANAGER QA",
-  "role_profile": "MANAGER QA",
-  "roles": [
-   {
-    "parent": "MANAGER QA",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Employee Self Service"
-   },
-   {
-    "parent": "MANAGER QA",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Employee"
-   }
-  ]
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2025-12-23 14:21:06.998005",
-  "name": "Inventory",
-  "role_profile": "Inventory",
-  "roles": [
-   {
-    "parent": "Inventory",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Stock User"
-   },
-   {
-    "parent": "Inventory",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Stock Manager"
-   },
-   {
-    "parent": "Inventory",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Item Manager"
-   },
-   {
-    "parent": "Inventory",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Purchase Manager"
-   },
-   {
-    "parent": "Inventory",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Purchase Master Manager"
-   },
-   {
-    "parent": "Inventory",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Purchase User"
-   },
-   {
-    "parent": "Inventory",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Quality Manager"
-   },
-   {
-    "parent": "Inventory",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Delivery Manager"
-   },
-   {
-    "parent": "Inventory",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Delivery User"
-   },
-   {
-    "parent": "Inventory",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "HR Manager"
-   },
-   {
-    "parent": "Inventory",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "HR User"
-   }
-  ]
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2025-11-30 08:56:42.975241",
-  "name": "Manufacturing",
-  "role_profile": "Manufacturing",
-  "roles": [
-   {
-    "parent": "Manufacturing",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Stock User"
-   },
-   {
-    "parent": "Manufacturing",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Manufacturing User"
-   },
-   {
-    "parent": "Manufacturing",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Manufacturing Manager"
-   }
-  ]
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2025-11-30 08:56:42.984960",
-  "name": "Accounts",
-  "role_profile": "Accounts",
-  "roles": [
-   {
-    "parent": "Accounts",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Accounts User"
-   },
-   {
-    "parent": "Accounts",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Accounts Manager"
-   }
-  ]
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2025-11-30 08:56:42.991657",
-  "name": "Sales",
-  "role_profile": "Sales",
-  "roles": [
-   {
-    "parent": "Sales",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Sales User"
-   },
-   {
-    "parent": "Sales",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Stock User"
-   },
-   {
-    "parent": "Sales",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Sales Manager"
-   }
-  ]
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2025-11-30 08:56:42.998911",
-  "name": "Purchase",
-  "role_profile": "Purchase",
-  "roles": [
-   {
-    "parent": "Purchase",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Item Manager"
-   },
-   {
-    "parent": "Purchase",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Stock User"
-   },
-   {
-    "parent": "Purchase",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Purchase User"
-   },
-   {
-    "parent": "Purchase",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Purchase Manager"
-   }
-  ]
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2025-11-30 08:58:12.248863",
-  "name": "HR",
-  "role_profile": "HR",
-  "roles": [
-   {
-    "parent": "HR",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "HR User"
-   },
-   {
-    "parent": "HR",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "HR Manager"
-   },
-   {
-    "parent": "HR",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Leave Approver"
-   },
-   {
-    "parent": "HR",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Expense Approver"
-   }
-  ]
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2026-02-25 11:32:15.298095",
-  "name": "Design Head",
-  "role_profile": "Design Head",
-  "roles": []
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2026-05-11 09:26:20.575754",
-  "name": "ADMIN",
-  "role_profile": "ADMIN",
-  "roles": [
-   {
-    "parent": "ADMIN",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Employee Self Service"
-   }
-  ]
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2026-02-25 11:59:17.269436",
-  "name": "DESIGN ENGINEER",
-  "role_profile": "DESIGN ENGINEER",
-  "roles": []
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2026-05-10 07:32:01.223351",
-  "name": "ENGINEER QA/QC CSWIP3.1",
-  "role_profile": "ENGINEER QA/QC CSWIP3.1",
-  "roles": [
-   {
-    "parent": "ENGINEER QA/QC CSWIP3.1",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Employee Self Service"
-   }
-  ]
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2026-02-25 13:33:16.544455",
-  "name": "DISPATCH HEAD",
-  "role_profile": "DISPATCH HEAD",
-  "roles": [
-   {
-    "parent": "DISPATCH HEAD",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Employee"
-   }
-  ]
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2026-05-10 07:27:30.554414",
-  "name": "QUALITY HEAD",
-  "role_profile": "QUALITY HEAD",
-  "roles": [
-   {
-    "parent": "QUALITY HEAD",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Employee Self Service"
-   },
-   {
-    "parent": "QUALITY HEAD",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Employee"
-   },
-   {
-    "parent": "QUALITY HEAD",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Leave Approver"
-   }
-  ]
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2026-03-16 15:44:20.603026",
-  "name": "Director",
-  "role_profile": "Director",
-  "roles": []
- },
- {
-  "docstatus": 0,
-  "doctype": "Role Profile",
-  "modified": "2026-05-11 09:32:31.486087",
-  "name": "PRODUCTION HEAD",
-  "role_profile": "PRODUCTION HEAD",
-  "roles": [
-   {
-    "parent": "PRODUCTION HEAD",
-    "parentfield": "roles",
-    "parenttype": "Role Profile",
-    "role": "Employee Self Service"
-   }
-  ]
- }
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "modified": "2026-10-14 16:02:26.152170",
+    "name": "MANAGER QA",
+    "role_profile": "MANAGER QA",
+    "roles": [
+      {
+        "parent": "MANAGER QA",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "MANAGER QA",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "MANAGER QA",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Quality Manager"
+      },
+      {
+        "parent": "MANAGER QA",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Manager"
+      },
+      {
+        "parent": "MANAGER QA",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Master Manager"
+      },
+      {
+        "parent": "MANAGER QA",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales User"
+      },
+      {
+        "parent": "MANAGER QA",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock Manager"
+      },
+      {
+        "parent": "MANAGER QA",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      },
+      {
+        "parent": "MANAGER QA",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects Manager"
+      },
+      {
+        "parent": "MANAGER QA",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects User"
+      },
+      {
+        "parent": "MANAGER QA",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Manager"
+      },
+      {
+        "parent": "MANAGER QA",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Master Manager"
+      },
+      {
+        "parent": "MANAGER QA",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase User"
+      },
+      {
+        "parent": "MANAGER QA",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Item Manager"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "modified": "2025-12-23 14:21:06.998005",
+    "name": "Inventory",
+    "role_profile": "Inventory",
+    "roles": [
+      {
+        "parent": "Inventory",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "Inventory",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "Inventory",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      },
+      {
+        "parent": "Inventory",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock Manager"
+      },
+      {
+        "parent": "Inventory",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Item Manager"
+      },
+      {
+        "parent": "Inventory",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Manager"
+      },
+      {
+        "parent": "Inventory",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Master Manager"
+      },
+      {
+        "parent": "Inventory",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase User"
+      },
+      {
+        "parent": "Inventory",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Quality Manager"
+      },
+      {
+        "parent": "Inventory",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Delivery Manager"
+      },
+      {
+        "parent": "Inventory",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Delivery User"
+      },
+      {
+        "parent": "Inventory",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "HR Manager"
+      },
+      {
+        "parent": "Inventory",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "HR User"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "modified": "2025-11-30 08:56:42.975241",
+    "name": "Manufacturing",
+    "role_profile": "Manufacturing",
+    "roles": [
+      {
+        "parent": "Manufacturing",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "Manufacturing",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "Manufacturing",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      },
+      {
+        "parent": "Manufacturing",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Manufacturing User"
+      },
+      {
+        "parent": "Manufacturing",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Manufacturing Manager"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "modified": "2025-11-30 08:56:42.984960",
+    "name": "Accounts",
+    "role_profile": "Accounts",
+    "roles": [
+      {
+        "parent": "Accounts",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "Accounts",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "Accounts",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Accounts Manager"
+      },
+      {
+        "parent": "Accounts",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Accounts User"
+      },
+      {
+        "parent": "Accounts",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "HR Manager"
+      },
+      {
+        "parent": "Accounts",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "HR User"
+      },
+      {
+        "parent": "Accounts",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Attendance Manager"
+      },
+      {
+        "parent": "Accounts",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Expense Approver"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "modified": "2025-11-30 08:56:42.991657",
+    "name": "Sales",
+    "role_profile": "Sales",
+    "roles": [
+      {
+        "parent": "Sales",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "Sales",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "Sales",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales User"
+      },
+      {
+        "parent": "Sales",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      },
+      {
+        "parent": "Sales",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Manager"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "modified": "2025-11-30 08:56:42.998911",
+    "name": "Purchase",
+    "role_profile": "Purchase",
+    "roles": [
+      {
+        "parent": "Purchase",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "Purchase",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "Purchase",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Manager"
+      },
+      {
+        "parent": "Purchase",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Master Manager"
+      },
+      {
+        "parent": "Purchase",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase User"
+      },
+      {
+        "parent": "Purchase",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Item Manager"
+      },
+      {
+        "parent": "Purchase",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "modified": "2025-11-30 08:58:12.248863",
+    "name": "HR",
+    "role_profile": "HR",
+    "roles": [
+      {
+        "parent": "HR",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "HR",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "HR",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "HR User"
+      },
+      {
+        "parent": "HR",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "HR Manager"
+      },
+      {
+        "parent": "HR",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Attendance Manager"
+      },
+      {
+        "parent": "HR",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Leave Approver"
+      },
+      {
+        "parent": "HR",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Expense Approver"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "modified": "2026-02-25 11:32:15.298095",
+    "name": "Design Head",
+    "role_profile": "Design Head",
+    "roles": [
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "System Manager"
+      },
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Item Manager"
+      },
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      },
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock Manager"
+      },
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Manufacturing User"
+      },
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Manufacturing Manager"
+      },
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects Manager"
+      },
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects User"
+      },
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Manager"
+      },
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase User"
+      },
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Master Manager"
+      },
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales User"
+      },
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Manager"
+      },
+      {
+        "parent": "Design Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Master Manager"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "modified": "2026-05-11 09:26:20.575754",
+    "name": "ADMIN",
+    "role_profile": "ADMIN",
+    "roles": [
+      {
+        "parent": "ADMIN",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "ADMIN",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "ADMIN",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Expense Approver"
+      },
+      {
+        "parent": "ADMIN",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Attendance Manager"
+      },
+      {
+        "parent": "ADMIN",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "HR User"
+      },
+      {
+        "parent": "ADMIN",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "HR Manager"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "modified": "2026-02-25 11:59:17.269436",
+    "name": "DESIGN ENGINEER",
+    "role_profile": "DESIGN ENGINEER",
+    "roles": [
+      {
+        "parent": "DESIGN ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "DESIGN ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "DESIGN ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects User"
+      },
+      {
+        "parent": "DESIGN ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "modified": "2026-05-10 07:32:01.223351",
+    "name": "ENGINEER QA/QC CSWIP3.1",
+    "role_profile": "ENGINEER QA/QC CSWIP3.1",
+    "roles": [
+      {
+        "parent": "ENGINEER QA/QC CSWIP3.1",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "ENGINEER QA/QC CSWIP3.1",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "ENGINEER QA/QC CSWIP3.1",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Quality Manager"
+      },
+      {
+        "parent": "ENGINEER QA/QC CSWIP3.1",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Manager"
+      },
+      {
+        "parent": "ENGINEER QA/QC CSWIP3.1",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Master Manager"
+      },
+      {
+        "parent": "ENGINEER QA/QC CSWIP3.1",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales User"
+      },
+      {
+        "parent": "ENGINEER QA/QC CSWIP3.1",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock Manager"
+      },
+      {
+        "parent": "ENGINEER QA/QC CSWIP3.1",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      },
+      {
+        "parent": "ENGINEER QA/QC CSWIP3.1",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects Manager"
+      },
+      {
+        "parent": "ENGINEER QA/QC CSWIP3.1",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects User"
+      },
+      {
+        "parent": "ENGINEER QA/QC CSWIP3.1",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Manager"
+      },
+      {
+        "parent": "ENGINEER QA/QC CSWIP3.1",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Master Manager"
+      },
+      {
+        "parent": "ENGINEER QA/QC CSWIP3.1",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase User"
+      },
+      {
+        "parent": "ENGINEER QA/QC CSWIP3.1",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Item Manager"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "modified": "2026-02-25 13:33:16.544455",
+    "name": "DISPATCH HEAD",
+    "role_profile": "DISPATCH HEAD",
+    "roles": [
+      {
+        "parent": "DISPATCH HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "DISPATCH HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "DISPATCH HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Delivery User"
+      },
+      {
+        "parent": "DISPATCH HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Delivery Manager"
+      },
+      {
+        "parent": "DISPATCH HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "modified": "2026-05-10 07:27:30.554414",
+    "name": "QUALITY HEAD",
+    "role_profile": "QUALITY HEAD",
+    "roles": [
+      {
+        "parent": "QUALITY HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "QUALITY HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "QUALITY HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Leave Approver"
+      },
+      {
+        "parent": "QUALITY HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Quality Manager"
+      },
+      {
+        "parent": "QUALITY HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "modified": "2026-03-16 15:44:20.603026",
+    "name": "Director",
+    "role_profile": "Director",
+    "roles": [
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Accounts Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Accounts User"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Attendance Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Customer"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Delivery Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Delivery User"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Expense Approver"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "HR Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "HR User"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Item Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Leave Approver"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Maintenance Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Maintenance User"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Manufacturing Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Manufacturing User"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects User"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Master Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase User"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Quality Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Master Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales User"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "System Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Academics User"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Agriculture Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Agriculture User"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Analytics"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Auditor"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Blogger"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Dashboard Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Fleet Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Fulfillment User"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "HOD"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Inbox User"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Interviewer"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Knowledge Base Contributor"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Knowledge Base Editor"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Newsletter Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Plate Weight Approver"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Prepared Report User"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Raven Admin"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Raven User"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Report Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Script Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Supplier"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Support Team"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Translator"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Vendor Management"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Website Manager"
+      },
+      {
+        "parent": "Director",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Workspace Manager"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "modified": "2026-05-11 09:32:31.486087",
+    "name": "PRODUCTION HEAD",
+    "role_profile": "PRODUCTION HEAD",
+    "roles": [
+      {
+        "parent": "PRODUCTION HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "PRODUCTION HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "PRODUCTION HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Manufacturing User"
+      },
+      {
+        "parent": "PRODUCTION HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Manufacturing Manager"
+      },
+      {
+        "parent": "PRODUCTION HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Maintenance User"
+      },
+      {
+        "parent": "PRODUCTION HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Maintenance Manager"
+      },
+      {
+        "parent": "PRODUCTION HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      },
+      {
+        "parent": "PRODUCTION HEAD",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects User"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "name": "Accountant",
+    "role_profile": "Accountant",
+    "roles": [
+      {
+        "parent": "Accountant",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "Accountant",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "Accountant",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Accounts Manager"
+      },
+      {
+        "parent": "Accountant",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Accounts User"
+      },
+      {
+        "parent": "Accountant",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "HR Manager"
+      },
+      {
+        "parent": "Accountant",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "HR User"
+      },
+      {
+        "parent": "Accountant",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Attendance Manager"
+      },
+      {
+        "parent": "Accountant",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Expense Approver"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "name": "Stores",
+    "role_profile": "Stores",
+    "roles": [
+      {
+        "parent": "Stores",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "Stores",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "Stores",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Accounts Manager"
+      },
+      {
+        "parent": "Stores",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Accounts User"
+      },
+      {
+        "parent": "Stores",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Attendance Manager"
+      },
+      {
+        "parent": "Stores",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects User"
+      },
+      {
+        "parent": "Stores",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects Manager"
+      },
+      {
+        "parent": "Stores",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase User"
+      },
+      {
+        "parent": "Stores",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Manager"
+      },
+      {
+        "parent": "Stores",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Master Manager"
+      },
+      {
+        "parent": "Stores",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales User"
+      },
+      {
+        "parent": "Stores",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Manager"
+      },
+      {
+        "parent": "Stores",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Master Manager"
+      },
+      {
+        "parent": "Stores",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      },
+      {
+        "parent": "Stores",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock Manager"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "name": "Commercial",
+    "role_profile": "Commercial",
+    "roles": [
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "HR Manager"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "HR User"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Attendance Manager"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Leave Approver"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Customer"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales User"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Manager"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Master Manager"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects User"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects Manager"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase User"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Manager"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Master Manager"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Delivery User"
+      },
+      {
+        "parent": "Commercial",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Delivery Manager"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "name": "Planning Head",
+    "role_profile": "Planning Head",
+    "roles": [
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "System Manager"
+      },
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Item Manager"
+      },
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      },
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock Manager"
+      },
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Manufacturing User"
+      },
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Manufacturing Manager"
+      },
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects Manager"
+      },
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects User"
+      },
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Manager"
+      },
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase User"
+      },
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Master Manager"
+      },
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales User"
+      },
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Manager"
+      },
+      {
+        "parent": "Planning Head",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Master Manager"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "name": "Head Engineering and Planning",
+    "role_profile": "Head Engineering and Planning",
+    "roles": [
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "System Manager"
+      },
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Item Manager"
+      },
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      },
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock Manager"
+      },
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Manufacturing User"
+      },
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Manufacturing Manager"
+      },
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects Manager"
+      },
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects User"
+      },
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Manager"
+      },
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase User"
+      },
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Master Manager"
+      },
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales User"
+      },
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Manager"
+      },
+      {
+        "parent": "Head Engineering and Planning",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Master Manager"
+      }
+    ]
+  },
+  {
+    "docstatus": 0,
+    "doctype": "Role Profile",
+    "name": "QUALITY ENGINEER",
+    "role_profile": "QUALITY ENGINEER",
+    "roles": [
+      {
+        "parent": "QUALITY ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee"
+      },
+      {
+        "parent": "QUALITY ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Employee Self Service"
+      },
+      {
+        "parent": "QUALITY ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Quality Manager"
+      },
+      {
+        "parent": "QUALITY ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Manager"
+      },
+      {
+        "parent": "QUALITY ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales Master Manager"
+      },
+      {
+        "parent": "QUALITY ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Sales User"
+      },
+      {
+        "parent": "QUALITY ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock Manager"
+      },
+      {
+        "parent": "QUALITY ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Stock User"
+      },
+      {
+        "parent": "QUALITY ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects Manager"
+      },
+      {
+        "parent": "QUALITY ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Projects User"
+      },
+      {
+        "parent": "QUALITY ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Manager"
+      },
+      {
+        "parent": "QUALITY ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase Master Manager"
+      },
+      {
+        "parent": "QUALITY ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Purchase User"
+      },
+      {
+        "parent": "QUALITY ENGINEER",
+        "parentfield": "roles",
+        "parenttype": "Role Profile",
+        "role": "Item Manager"
+      }
+    ]
+  }
 ]
