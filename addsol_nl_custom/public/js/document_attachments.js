@@ -137,7 +137,8 @@ function upload_one(frm, doctype, type_key, file) {
 }
 
 function render(frm, doctype) {
-	const container = frm.get_field(FIELD) && frm.get_field(FIELD).$wrapper[0];
+	const field = frm.get_field(FIELD);
+	const container = field && field.$wrapper[0];
 	if (!container) return;
 
 	frappe.call({
@@ -147,12 +148,7 @@ function render(frm, doctype) {
 			const config = config_res && config_res.message;
 			if (!config) return;
 			if (frm.is_new()) {
-				frappe.model.set_value(
-					doctype,
-					frm.doc.name,
-					FIELD,
-					render_panel(frm, config, []),
-				);
+				field.set_value(render_panel(frm, config, []));
 				return;
 			}
 			frappe.call({
@@ -160,12 +156,7 @@ function render(frm, doctype) {
 				args: { doctype, docname: frm.doc.name },
 				callback: (files_res) => {
 					const files = (files_res && files_res.message && files_res.message.files) || [];
-					frappe.model.set_value(
-						doctype,
-						frm.doc.name,
-						FIELD,
-						render_panel(frm, config, files),
-					);
+					field.set_value(render_panel(frm, config, files));
 					bind_events(frm, container, doctype);
 				},
 			});
