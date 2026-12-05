@@ -899,3 +899,39 @@ and the app's notification After Submission Of SO. Standard definitions belong t
 the owning app's notification directory and follow normal module sync. Importing
 them as fixtures can trigger Cannot edit Standard Notification in production.
 Do not toggle developer_mode or delete live Notifications to work around it.
+
+## Cutting plans (2026-12-04)
+
+`Cutting Plan` and its receipt/session DocTypes now belong to `erpnext_ui`; NL
+retains compatibility aliases for the former endpoint paths. ERP UI migrates
+previous NL-owned DocTypes in place. Deploy both updated apps before migration;
+verify existing records on a test copy. NL's historical Plate Offcut remains
+independent and is not reinterpreted.
+
+`Cutting Plan` is a non-submittable planning document for one optional source
+serial, several eligible same-company job cards and planned assigned/offcut
+pieces. The controller checks document read permissions, eligibility, company,
+destination membership and positive dimensions/counts. Saving with a source
+calculates per-piece estimates from its pricing snapshot, checks individual
+dimensions and quantity balances; it does not verify physical nesting. It does
+not reserve or move stock, start job cards on save or create Items. It is separate from
+historical `Plate Offcut` and its single-project
+posting. `bench migrate` is required; live-site validation remains pending.
+
+A saved plan with a source serial and a cutting warehouse can request a normal
+Material Transfer. The request carries the plan, exact serial and optional batch;
+the Store queue preselects the tracking and the ERP UI Stock Entry hook checks it.
+The request does not reserve stock. After the request is fully fulfilled and the
+serial is in the cutting warehouse, an authorized operator may acknowledge the
+handover in an immutable receipt record. This record is historical; the serial
+can move later and must be rechecked before cutting. The endpoint rejects sites
+with Material Request workflows until that approval path is implemented.
+Deploy/migrate ERP UI before NL and verify serial movement on a test site.
+
+The cutting plan session starts eligible cards using ERP UI's native-validated
+start action after checking receipt and current serial location. It records the
+exact new time-log names; stop refuses to touch a card if the open logs differ,
+and a recovery action closes a session only after all its own logs are closed.
+The POST operations depend on Frappe transaction rollback on error. Native
+employee/workstation overlap, material and approval rules still apply. No output
+stock conversion is implemented. Migrate and exercise on a representative site.
